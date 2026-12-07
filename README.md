@@ -50,6 +50,7 @@
 | CLERC (2024) | [📄](https://arxiv.org/abs/2406.17186) [🤗](https://huggingface.co/datasets/jhu-clsp/CLERC) [💻](https://github.com/bohanhou14/CLERC) | Legal case retrieval | 🇬🇧 | Large corpus for retrieval and RAG |
 | LEAD (2024) | [📄](https://arxiv.org/abs/2410.06581) [💻](https://github.com/thunlp/LEAD) | Legal case retrieval | Various | 100K+ pairs of similar legal cases |
 | Legal IR Philippines (2024) | [📄](https://aclanthology.org/2024.paclic-1.35.pdf) | Philippine legal documents | 🇵🇭 | Datasets with synthetic queries |
+| Nigeria NDPA 2023 & GAID 2025 (Estreat, 2026) | [🤗](https://huggingface.co/datasets/estreatng/nigeria-ndpa-2023-gaid-2025) [💻](https://github.com/NijTeck/ndpa-gaid-2025-checklist) | Nigerian data protection legislation & compliance | 🇳🇬 🇬🇧 | NDPA 2023 reference + GAID 2025 Schedule 2 structured JSON/CSV/JSONL |
 
 #### <ins>Legal Question Answering</ins> (LQA)
 
