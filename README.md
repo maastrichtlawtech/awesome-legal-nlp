@@ -120,6 +120,7 @@
 | LegalCore Models (2025) | [📄](https://aclanthology.org/2025.findings-acl.1284.pdf) | 🌍 | Event coreference resolution for legal texts |
 | Legal LLaMA (2025) | [📄](https://arxiv.org/abs/2305.15062) | 🇨🇳 | Chinese legal domain adaptations |
 | FairLex Domain Models (2024-2025) | [🤗](https://huggingface.co/collections/coastalcph/legal-nlp-683ffd107b0dc24048c449ae) | 🌍 | Domain-specific BERT models for 4 jurisdictions |
+| LegalSENN (Roufas et al., 2026) | [📄](https://doi.org/10.1007/s44163-026-02932-3) [🤗](https://huggingface.co/kanekiii/legalsenn-scotus) [💻](https://github.com/NikolasRoufas/LegalSENN) [🌐](https://huggingface.co/spaces/kanekiii/legalsenn-explainer) | 🇬🇧 | 110M |
 
 ## 📚  Books
 
