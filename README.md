@@ -192,6 +192,7 @@ Other cool resources to check:
 
 ### Evaluation Tools
 
+- [IPtorch](https://iptorch.com) - Full-text mechanical patent prior-art search and automated limitation-by-limitation claim charting across 6.2M US (1976+) and EP (1978+) patents (free web/MCP search and pay-per-chart API).
 - Embedding Benchmarking Tools: MTEB, Hugging Face evaluate, LegalBench, COLIEE [[🌐]](https://milvus.io/ai-quick-reference/what-tools-can-benchmark-embeddings-for-legal-datasets)
 - Legal Argument Mining Tools: RMU:ECHR corpus and mining models [[💻]](https://github.com/trusthlt/mining-legal-arguments)
 - Multilingual Legal Processing: Evaluation pipelines for multilingual legal LLMs [[📄]](https://arxiv.org/html/2509.22472v1)
